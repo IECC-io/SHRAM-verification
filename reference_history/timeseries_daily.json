@@ -4,13 +4,13 @@
  "n_days": 1,
  "series": [
   {
-   "date": "2026-12-11",
-   "n_districts": 752,
+   "date": "2026-12-12",
+   "n_districts": 753,
    "imd_heatwave": 0,
    "imd_severe": 0,
-   "shram_met5_zone5": 16,
+   "shram_met5_zone5": 372,
    "shram_met5_zone6": 0,
-   "shram_met6_zone5": 163,
+   "shram_met6_zone5": 551,
    "shram_met6_zone6": 0
   }
  ]
